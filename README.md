@@ -1,7 +1,5 @@
 # Healthcare Cybersecurity Control Crosswalk
 
-# Healthcare Cybersecurity Control Crosswalk
-
 ## Overview
 
 I created this project to gain hands-on experience in governance, risk and compliance (GRC). I wanted to better understand how different cybersecurity frameworks and regulatory requirements relate to one another and how an organization can manage multiple requirements at once.
